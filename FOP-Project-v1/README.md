@@ -1,14 +1,18 @@
 # 💧 Water for the Quetta Valley — KAREZ-26
 
 ## 📌 Overview
-A C++ project based on the water challenges faced by the Quetta Valley. It explores how programming can help address real-world water-related problems.
+A C++ programming project based on the water-related challenges of the Quetta Valley. It explores how programming can be used to work with real-world problems through a practical software solution.
+
+## 📝 Project Summary
+This project is developed around the KAREZ-26 scenario. It is a command-line (CMD-based) application where users interact with the program through text input and output. The project applies programming logic and problem-solving techniques to the given water-related scenario.
 
 ## 🎯 Project Objective
-To develop a programming solution for the given water-related problem using C++ and apply logical thinking and problem-solving skills.
+To develop a C++ application that addresses the given KAREZ-26 problem scenario while applying fundamental programming concepts and logical problem-solving skills.
 
-## 🛠️ Technology Used
-- C++
+## 🛠️ Technologies Used
+- **C++**
+- **Command-Line Interface (CLI)**
 
 ---
 
-*Using code to explore real-world problems.*
+*Using programming to explore real-world challenges.*
