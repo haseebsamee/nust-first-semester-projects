@@ -1,0 +1,5 @@
+T0001 | admin | LOGIN-FAIL | Incorrect password
+T0002 | k | LOGIN-FAIL | User does not exist
+T0003 | UNKNOWN | LOGIN-FAIL | User does not exist
+T0004 | j | LOGIN-FAIL | User does not exist
+T0005 | j | LOGIN-FAIL | User does not exist
